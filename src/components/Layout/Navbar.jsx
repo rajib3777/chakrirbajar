@@ -37,11 +37,11 @@ const Navbar = () => {
                                     <ul className="main-menu">
                                         <li><Link to="/">হোম</Link></li>
                                         <li><Link to="/jobs">চাকরি খুঁজুন</Link></li>
-                                        {user?.is_employer && (
-                                            <li><Link to="/post-job">চাকরি পোস্ট করুন</Link></li>
+                                        {user?.role === 'Employer' && (
+                                            <li><Link to="/post-job">ড্যাশবোর্ড</Link></li>
                                         )}
-                                        {user?.is_candidate && (
-                                            <li><Link to="/profile">আমার প্রোফাইল</Link></li>
+                                        {user?.role === 'JobSeeker' && (
+                                            <li><Link to="/profile">ড্যাশবোর্ড</Link></li>
                                         )}
                                         <li><Link to="/about">আমাদের সম্পর্কে</Link></li>
                                         {!user && (
@@ -66,7 +66,7 @@ const Navbar = () => {
                                         <span className="text-link-bd-btom mr-20" style={{ color: '#3c65f5', fontWeight: 600 }}>
                                             👤 {user.username}
                                         </span>
-                                        <button onClick={handleLogout} className="btn btn-default btn-shadow hover-up" style={{ marginLeft: '16px' }}>
+                                        <button onClick={handleLogout} className="btn-logout-nav hover-up d-none d-lg-inline-block" style={{ marginLeft: '16px' }}>
                                             লগআউট
                                         </button>
                                     </>
@@ -104,8 +104,8 @@ const Navbar = () => {
                                 <ul className="mobile-menu font-heading">
                                     <li><Link to="/" onClick={() => setMobileOpen(false)}>হোম</Link></li>
                                     <li><Link to="/jobs" onClick={() => setMobileOpen(false)}>চাকরি খুঁজুন</Link></li>
-                                    {user?.is_employer && <li><Link to="/post-job" onClick={() => setMobileOpen(false)}>চাকরি পোস্ট করুন</Link></li>}
-                                    {user?.is_candidate && <li><Link to="/profile" onClick={() => setMobileOpen(false)}>আমার প্রোফাইল</Link></li>}
+                                    {user?.role === 'Employer' && <li><Link to="/post-job" onClick={() => setMobileOpen(false)}>ড্যাশবোর্ড</Link></li>}
+                                    {user?.role === 'JobSeeker' && <li><Link to="/profile" onClick={() => setMobileOpen(false)}>ড্যাশবোর্ড</Link></li>}
                                     <li><Link to="/about" onClick={() => setMobileOpen(false)}>আমাদের সম্পর্কে</Link></li>
                                 </ul>
                             </nav>

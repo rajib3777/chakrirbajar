@@ -70,7 +70,7 @@ const About = () => {
                         <p className="mt-20 mb-30" style={{ color: 'rgba(255,255,255,0.9)', fontSize: '18px' }}>হাজারো চাকরির সুযোগ আপনার অপেক্ষায়। দেরি না করে এখনই আমাদের সাথে যুক্ত হন।</p>
                         <div className="d-flex justify-content-center" style={{ gap: '20px' }}>
                             <a href="/register" className="btn btn-default" style={{ background: '#fff', color: '#3c65f5', fontWeight: 700 }}>নিবন্ধন করুন</a>
-                            <a href="/jobs" className="btn btn-border" style={{ borderColor: '#fff', color: '#fff' }}>চাকরি খুঁজুন</a>
+                            <a href="/jobs" className="btn btn-border" style={{ background: 'transparent', borderColor: '#fff', color: '#fff' }}>চাকরি খুঁজুন</a>
                         </div>
                     </div>
                 </div>

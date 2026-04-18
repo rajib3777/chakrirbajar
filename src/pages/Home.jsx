@@ -109,16 +109,16 @@ const Home = () => {
                 <div className="container">
                     <div className="row" style={{ background: 'linear-gradient(135deg,#3c65f5,#05c3ff)', borderRadius: '16px', padding: '30px 20px' }}>
                         <div className="col-md-3 col-6">
-                            <CountUpNumber end={18265} label="সক্রিয় চাকরি" duration={2500} />
+                            <CountUpNumber end={1021} label="সক্রিয় চাকরি" duration={2500} />
                         </div>
                         <div className="col-md-3 col-6">
-                            <CountUpNumber end={8962} label="নিবন্ধিত কোম্পানি" duration={2500} />
+                            <CountUpNumber end={457} label="নিবন্ধিত কোম্পানি" duration={2500} />
                         </div>
                         <div className="col-md-3 col-6">
-                            <CountUpNumber end={350000} label="সফল প্রার্থী" duration={3000} />
+                            <CountUpNumber end={15000} label="সফল প্রার্থী" duration={3000} />
                         </div>
                         <div className="col-md-3 col-6">
-                            <CountUpNumber end={140000} label="প্রতিদিনের আবেদন" duration={3000} />
+                            <CountUpNumber end={21738} label="প্রতিদিনের আবেদন" duration={3000} />
                         </div>
                     </div>
                 </div>
@@ -129,7 +129,7 @@ const Home = () => {
                 <div className="container">
                     <div className="row align-items-end mb-50">
                         <div className="col-lg-7">
-                            <h2 className="section-title mb-10 wow animate__animated animate__fadeInUp">ক্যাটাগরি অনুযায়ী খুঁজুন</h2>
+                            <h2 className="section-title mb-10 wow animate__animated animate__fadeInUp" style={{ wordBreak: 'break-word', lineHeight: '1.5' }}>ক্যাটাগরি অনুযায়ী খুঁজুন</h2>
                             <p className="color-black-5 wow animate__animated animate__fadeInUp">আপনার পছন্দের পেশায় হাজারো চাকরির সুযোগ অপেক্ষা করছে।</p>
                         </div>
                         <div className="col-lg-5 text-lg-end wow animate__animated animate__fadeInUp">
@@ -343,6 +343,30 @@ const Home = () => {
                     <div className="text-center mt-30">
                         <Link to="/register" className="btn btn-default hover-up px-50 mr-20">এখনই শুরু করুন</Link>
                         <Link to="/post-job" className="btn btn-border hover-up px-50">চাকরি পোস্ট করুন</Link>
+                    </div>
+                </div>
+            </section>
+
+            {/* Contact Box */}
+            <section id="contact-section" className="section-box mt-50 mb-50">
+                <div className="container">
+                    <div className="box-newsletter text-center" style={{ background: 'linear-gradient(135deg, #05c3ff, #3c65f5)', borderRadius: '16px', padding: '50px 30px', color: '#fff' }}>
+                        <h2 className="mb-20 wow animate__animated animate__fadeInUp" style={{ color: '#fff' }}>যোগাযোগ করুন</h2>
+                        <p className="color-white mb-40 wow animate__animated animate__fadeInUp">যে কোনো প্রয়োজনে আমাদের সাথে সরাসরি যোগাযোগ করুন অথবা ইমেইল পাঠান।</p>
+                        <div className="row justify-content-center">
+                            <div className="col-lg-4 col-md-6 mb-20">
+                                <div style={{ background: 'rgba(255,255,255,0.1)', padding: '20px', borderRadius: '8px' }}>
+                                    <h4 className="color-white mb-10" style={{ fontSize: '20px' }}>📞 ফোন নম্বর</h4>
+                                    <p className="font-lg color-white">+880 1700 000000</p>
+                                </div>
+                            </div>
+                            <div className="col-lg-4 col-md-6 mb-20">
+                                <div style={{ background: 'rgba(255,255,255,0.1)', padding: '20px', borderRadius: '8px' }}>
+                                    <h4 className="color-white mb-10" style={{ fontSize: '20px' }}>✉️ ইমেইল ঠিকানা</h4>
+                                    <p className="font-lg color-white">support@chakrirbajar.com</p>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </section>

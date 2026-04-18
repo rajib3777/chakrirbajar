@@ -4,7 +4,7 @@ import api from '../api';
 import { useTranslation } from 'react-i18next';
 
 const Login = () => {
-    const [username, setUsername] = useState('');
+    const [loginId, setLoginId] = useState('');
     const [password, setPassword] = useState('');
     const [error, setError] = useState('');
     const navigate = useNavigate();
@@ -13,14 +13,13 @@ const Login = () => {
     const handleSubmit = async (e) => {
         e.preventDefault();
         try {
-            const res = await api.post('login/', { username, password });
-            localStorage.setItem('access_token', res.data.access);
-            localStorage.setItem('refresh_token', res.data.refresh);
+            const res = await api.post('login/', { login_id: loginId, password });
+            localStorage.setItem('access_token', res.data.token);
             localStorage.setItem('user', JSON.stringify(res.data.user));
             navigate('/');
             window.location.reload();
         } catch (err) {
-            setError('ইউজারনেম বা পাসওয়ার্ড সঠিক নয়।');
+            setError(err.response?.data?.error || 'ইউজারনেম বা পাসওয়ার্ড সঠিক নয়।');
         }
     };
 
@@ -35,8 +34,8 @@ const Login = () => {
                             {error && <div className="alert alert-danger">{error}</div>}
                             <form className="login-register text-start mt-20" onSubmit={handleSubmit}>
                                 <div className="form-group">
-                                    <label className="form-label">ইউজারনেম</label>
-                                    <input className="form-control" type="text" value={username} onChange={e => setUsername(e.target.value)} required />
+                                    <label className="form-label">ইউজারনেম বা মোবাইল নম্বর</label>
+                                    <input className="form-control" type="text" value={loginId} onChange={e => setLoginId(e.target.value)} required />
                                 </div>
                                 <div className="form-group">
                                     <label className="form-label">পাসওয়ার্ড</label>

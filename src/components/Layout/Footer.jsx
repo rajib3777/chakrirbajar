@@ -45,8 +45,6 @@ const Footer = () => {
                         <ul className="menu-footer mt-40">
                             <li><Link to="/post-job">চাকরি পোস্ট করুন</Link></li>
                             <li><Link to="/register">নিবন্ধন করুন</Link></li>
-                            <li><a href="#">মূল্য তালিকা</a></li>
-                            <li><a href="#">সাহায্য</a></li>
                         </ul>
                     </div>
                     <div className="col-md-2 col-xs-6">
@@ -55,7 +53,7 @@ const Footer = () => {
                             <li><a href="#">গোপনীয়তা নীতি</a></li>
                             <li><a href="#">ব্যবহারের শর্তাবলি</a></li>
                             <li><a href="#">জিজ্ঞাসিত প্রশ্ন</a></li>
-                            <li><a href="#">যোগাযোগ</a></li>
+                            <li><a href="/#contact-section">যোগাযোগ</a></li>
                         </ul>
                     </div>
                 </div>
